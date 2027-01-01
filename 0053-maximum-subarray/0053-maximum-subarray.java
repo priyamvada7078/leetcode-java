@@ -1,19 +1,32 @@
-// Kadane's Algorithm is one of the most important array algorithms for DSA interviews. It's especially important for solving the Maximum Subarray Sum problem.
+//DP approach
+//Define:
+//dp[i] = Maximum sum of a subarray ending exactly at index i.
+//We have two choices:
+//1. Start a new subarray from the current element.
+//2. Extend the previous subarray by adding the current element.
 class Solution {
     public int maxSubArray(int[] nums) {
 
-        int sum = 0;
-        int maxi = Integer.MIN_VALUE;
+        int n = nums.length;
 
-        for (int i = 0; i < nums.length; i++) {
+        if (n == 0) {
+            return 0;
+        }
 
-            sum += nums[i];
+        int[] dp = new int[n];
 
-            maxi = Math.max(maxi, sum);
+        dp[0] = nums[0];
 
-            if (sum < 0) {
-                sum = 0;
-            }
+        int maxi = dp[0];
+
+        for (int i = 1; i < n; i++) {
+
+            dp[i] = Math.max(
+                nums[i],
+                nums[i] + dp[i - 1]
+            );
+
+            maxi = Math.max(maxi, dp[i]);
         }
 
         return maxi;
