@@ -219,6 +219,7 @@ Preparing for:
 | [0136-single-number](https://github.com/priyamvada7078/leetcode-java/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/priyamvada7078/leetcode-java/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/priyamvada7078/leetcode-java/tree/master/0139-word-break) |
+| [0169-majority-element](https://github.com/priyamvada7078/leetcode-java/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/priyamvada7078/leetcode-java/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/priyamvada7078/leetcode-java/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/priyamvada7078/leetcode-java/tree/master/0213-house-robber-ii) |
@@ -326,6 +327,7 @@ Preparing for:
 | [0037-sudoku-solver](https://github.com/priyamvada7078/leetcode-java/tree/master/0037-sudoku-solver) |
 | [0139-word-break](https://github.com/priyamvada7078/leetcode-java/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/priyamvada7078/leetcode-java/tree/master/0146-lru-cache) |
+| [0169-majority-element](https://github.com/priyamvada7078/leetcode-java/tree/master/0169-majority-element) |
 | [0460-lfu-cache](https://github.com/priyamvada7078/leetcode-java/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/priyamvada7078/leetcode-java/tree/master/0496-next-greater-element-i) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/priyamvada7078/leetcode-java/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -476,6 +478,7 @@ Preparing for:
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/priyamvada7078/leetcode-java/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/priyamvada7078/leetcode-java/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/priyamvada7078/leetcode-java/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/priyamvada7078/leetcode-java/tree/master/0191-number-of-1-bits) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/priyamvada7078/leetcode-java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -645,6 +648,7 @@ Preparing for:
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/priyamvada7078/leetcode-java/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/priyamvada7078/leetcode-java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/priyamvada7078/leetcode-java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1096-brace-expansion-ii](https://github.com/priyamvada7078/leetcode-java/tree/master/1096-brace-expansion-ii) |
@@ -704,6 +708,7 @@ Preparing for:
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/priyamvada7078/leetcode-java/tree/master/0169-majority-element) |
 | [1267-count-servers-that-communicate](https://github.com/priyamvada7078/leetcode-java/tree/master/1267-count-servers-that-communicate) |
 | [2029-stone-game-ix](https://github.com/priyamvada7078/leetcode-java/tree/master/2029-stone-game-ix) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/priyamvada7078/leetcode-java/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -773,4 +778,8 @@ Preparing for:
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/priyamvada7078/leetcode-java/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/priyamvada7078/leetcode-java/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
