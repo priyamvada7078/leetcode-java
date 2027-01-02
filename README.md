@@ -202,6 +202,7 @@ Preparing for:
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/priyamvada7078/leetcode-java/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/priyamvada7078/leetcode-java/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/priyamvada7078/leetcode-java/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/priyamvada7078/leetcode-java/tree/master/0040-combination-sum-ii) |
@@ -567,6 +568,7 @@ Preparing for:
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/priyamvada7078/leetcode-java/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/priyamvada7078/leetcode-java/tree/master/0042-trapping-rain-water) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/priyamvada7078/leetcode-java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/priyamvada7078/leetcode-java/tree/master/1385-find-the-distance-value-between-two-arrays) |
